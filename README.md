@@ -50,6 +50,17 @@ NeuroTrack provides a simple and private screening interface that can help stude
 
 ---
 
+## How the assessment works
+
+The assessment in this repository is implemented in the React frontend, in `src/App.jsx` (`calcResults`).
+
+- Answers are grouped into anxiety, emotional and behaviour indicators.
+- A total score is calculated from the scored answers and converted to a percentage.
+- Risk level is low below 40%, borderline from 40% to 70%, and high above 70%.
+- If suicidal ideation is indicated, a crisis flag is raised in the result.
+
+This repository contains the frontend and this in-browser scoring. No Python backend is included in this repository.
+
 ## Tech Stack
 
 - React.js
@@ -57,7 +68,7 @@ NeuroTrack provides a simple and private screening interface that can help stude
 - JavaScript
 - HTML
 - CSS
-- Machine Learning concept integration
+- Rule-based risk scoring in JavaScript (`src/App.jsx`)
 - Git & GitHub
 
 ---
