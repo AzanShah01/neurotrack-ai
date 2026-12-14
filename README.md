@@ -1,6 +1,6 @@
-# NeuroTrack AI
+# NeuroTrack — Student Wellbeing Assessment
 
-NeuroTrack AI is an AI-powered student mental health screening web application designed to support early awareness of depression-related risk patterns among university students.
+NeuroTrack is a React student wellbeing assessment web application designed to support early awareness of depression-related risk patterns among university students. Scoring is transparent and rule-based in the frontend; it is explicitly not a trained ML model or ML backend.
 
 The system provides a private, anonymous, and user-friendly self-assessment experience based on a structured questionnaire. It helps users understand possible mental health risk indicators and provides supportive resources.
 
@@ -14,7 +14,7 @@ Mental health challenges among university students are becoming increasingly com
 
 NeuroTrack aims to provide an accessible web-based screening platform that allows students to complete a self-assessment and receive a risk-level result with guidance and support resources.
 
-The project focuses on combining AI concepts, web development, and mental health awareness in a responsible and student-centered way.
+The project focuses on combining structured self-assessment, web development, and mental health awareness in a responsible and student-centered way.
 
 ---
 
